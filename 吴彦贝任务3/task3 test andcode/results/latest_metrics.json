@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-10-31T14:51:33.288812+00:00",
+  "python": "3.12.16",
+  "pytorch": "2.14.1+cu130",
+  "device": "cuda",
+  "train_examples": 60000,
+  "test_examples": 10000,
+  "epochs": 5,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "final_test_accuracy": 0.9738,
+  "final_test_loss": 0.08491948321880773,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2777838501095772,
+      "train_accuracy": 0.9188666666666667,
+      "test_loss": 0.13533985428214074,
+      "test_accuracy": 0.9582
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.10099829132755597,
+      "train_accuracy": 0.96955,
+      "test_loss": 0.09895221416540444,
+      "test_accuracy": 0.9705
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.06577047659953435,
+      "train_accuracy": 0.9802166666666666,
+      "test_loss": 0.08919521748069674,
+      "test_accuracy": 0.9732
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.04835199814985196,
+      "train_accuracy": 0.9851666666666666,
+      "test_loss": 0.08222838551811874,
+      "test_accuracy": 0.9757
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.03496283481121063,
+      "train_accuracy": 0.9890333333333333,
+      "test_loss": 0.08491948321880773,
+      "test_accuracy": 0.9738
+    }
+  ]
+}
